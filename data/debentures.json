@@ -2,7 +2,7 @@
  "data_referencia": "2026-12-17",
  "data_anterior": "2026-12-16",
  "anbima_desde": "2026-09-14",
- "gerado_em": "2026-12-18T02:41+00:00",
+ "gerado_em": "2026-12-18T16:17+00:00",
  "fonte": "ANBIMA (taxas indicativas) e SND/debentures.com.br (negócios)",
  "emissores": [
   "CSN",
@@ -676,14 +676,14 @@
      73.2191
     ]
    ],
-   "negocios_dias": 658,
+   "negocios_dias": 659,
    "negocios_desde": "2023-01-25",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 1134.0,
-    "n": 6.0,
-    "pu_medio": 735.524201,
-    "pct_curva": 68.22
+    "data": "2026-12-17",
+    "qtd": 35945.0,
+    "n": 25.0,
+    "pu_medio": 775.847403,
+    "pct_curva": 71.91
    }
   },
   {
@@ -1334,14 +1334,14 @@
      48.4667
     ]
    ],
-   "negocios_dias": 556,
+   "negocios_dias": 557,
    "negocios_desde": "2024-05-10",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 14.0,
-    "n": 2.0,
-    "pu_medio": 813.573271,
-    "pct_curva": 71.65
+    "data": "2026-12-17",
+    "qtd": 12.0,
+    "n": 3.0,
+    "pu_medio": 815.713854,
+    "pct_curva": 71.79
    }
   },
   {
@@ -1663,14 +1663,14 @@
      48.1883
     ]
    ],
-   "negocios_dias": 375,
+   "negocios_dias": 376,
    "negocios_desde": "2024-12-06",
    "ultimo_negocio": {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "qtd": 28.0,
     "n": 2.0,
-    "pu_medio": 317.232927,
-    "pct_curva": 28.73
+    "pu_medio": 276.198638,
+    "pct_curva": 25.0
    }
   },
   {
@@ -1992,14 +1992,14 @@
      48.1425
     ]
    ],
-   "negocios_dias": 511,
+   "negocios_dias": 512,
    "negocios_desde": "2023-07-21",
    "ultimo_negocio": {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "qtd": 14.0,
     "n": 1.0,
-    "pu_medio": 528.469804,
-    "pct_curva": 44.25
+    "pu_medio": 529.096324,
+    "pct_curva": 44.27
    }
   },
   {
@@ -2321,14 +2321,14 @@
      69.7628
     ]
    ],
-   "negocios_dias": 1261,
+   "negocios_dias": 1262,
    "negocios_desde": "2021-08-05",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 252.0,
-    "n": 19.0,
-    "pu_medio": 964.95294,
-    "pct_curva": 70.96
+    "data": "2026-12-17",
+    "qtd": 318.0,
+    "n": 9.0,
+    "pu_medio": 736.669355,
+    "pct_curva": 54.15
    }
   },
   {
@@ -2650,14 +2650,14 @@
      71.0746
     ]
    ],
-   "negocios_dias": 1080,
+   "negocios_dias": 1081,
    "negocios_desde": "2022-08-12",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 936.0,
-    "n": 46.0,
-    "pu_medio": 768.342593,
-    "pct_curva": 61.94
+    "data": "2026-12-17",
+    "qtd": 897.0,
+    "n": 37.0,
+    "pu_medio": 697.941045,
+    "pct_curva": 56.23
    }
   },
   {
@@ -2979,14 +2979,14 @@
      49.29
     ]
    ],
-   "negocios_dias": 1176,
+   "negocios_dias": 1177,
    "negocios_desde": "2021-11-05",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 22.0,
-    "n": 3.0,
-    "pu_medio": 793.094685,
-    "pct_curva": 58.29
+    "data": "2026-12-17",
+    "qtd": 430.0,
+    "n": 7.0,
+    "pu_medio": 630.575212,
+    "pct_curva": 46.32
    }
   },
   {
@@ -3308,14 +3308,14 @@
      62.9516
     ]
    ],
-   "negocios_dias": 1077,
+   "negocios_dias": 1078,
    "negocios_desde": "2022-08-17",
    "ultimo_negocio": {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "qtd": 200.0,
-    "n": 9.0,
-    "pu_medio": 699.837684,
-    "pct_curva": 56.37
+    "n": 14.0,
+    "pu_medio": 668.816854,
+    "pct_curva": 53.84
    }
   },
   {
@@ -3637,14 +3637,14 @@
      54.3422
     ]
    ],
-   "negocios_dias": 688,
+   "negocios_dias": 689,
    "negocios_desde": "2022-09-09",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 128.0,
-    "n": 2.0,
-    "pu_medio": 457.435903,
-    "pct_curva": 45.14
+    "data": "2026-12-17",
+    "qtd": 10.0,
+    "n": 1.0,
+    "pu_medio": 407.297121,
+    "pct_curva": 40.17
    }
   },
   {
@@ -3966,14 +3966,14 @@
      54.0442
     ]
    ],
-   "negocios_dias": 703,
+   "negocios_dias": 704,
    "negocios_desde": "2023-03-20",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 103.0,
-    "n": 2.0,
-    "pu_medio": 391.539611,
-    "pct_curva": 38.57
+    "data": "2026-12-17",
+    "qtd": 1176.0,
+    "n": 8.0,
+    "pu_medio": 509.609809,
+    "pct_curva": 50.18
    }
   },
   {
@@ -8901,14 +8901,14 @@
      76.9137
     ]
    ],
-   "negocios_dias": 1065,
+   "negocios_dias": 1066,
    "negocios_desde": "2021-07-30",
    "ultimo_negocio": {
-    "data": "2026-12-15",
-    "qtd": 64.0,
-    "n": 5.0,
-    "pu_medio": 1084.086152,
-    "pct_curva": 79.12
+    "data": "2026-12-17",
+    "qtd": 40.0,
+    "n": 2.0,
+    "pu_medio": 1053.021855,
+    "pct_curva": 76.8
    }
   },
   {
@@ -9559,14 +9559,14 @@
      76.8789
     ]
    ],
-   "negocios_dias": 1070,
+   "negocios_dias": 1071,
    "negocios_desde": "2022-08-11",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 54.0,
-    "n": 7.0,
-    "pu_medio": 1041.23345,
-    "pct_curva": 84.95
+    "data": "2026-12-17",
+    "qtd": 3747.0,
+    "n": 23.0,
+    "pu_medio": 943.908132,
+    "pct_curva": 76.97
    }
   },
   {
@@ -10217,14 +10217,14 @@
      95.4988
     ]
    ],
-   "negocios_dias": 189,
+   "negocios_dias": 190,
    "negocios_desde": "2025-06-03",
    "ultimo_negocio": {
-    "data": "2026-12-14",
-    "qtd": 142.0,
-    "n": 6.0,
-    "pu_medio": 1127.031527,
-    "pct_curva": 93.91
+    "data": "2026-12-17",
+    "qtd": 2220.0,
+    "n": 12.0,
+    "pu_medio": 1146.289907,
+    "pct_curva": 95.37
    }
   },
   {
@@ -10546,14 +10546,14 @@
      66.5564
     ]
    ],
-   "negocios_dias": 326,
+   "negocios_dias": 327,
    "negocios_desde": "2025-04-04",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 114.0,
-    "n": 2.0,
-    "pu_medio": 688.015568,
-    "pct_curva": 64.53
+    "data": "2026-12-17",
+    "qtd": 8222.0,
+    "n": 10.0,
+    "pu_medio": 709.591247,
+    "pct_curva": 66.51
    }
   },
   {
@@ -10875,14 +10875,14 @@
      74.6266
     ]
    ],
-   "negocios_dias": 1173,
+   "negocios_dias": 1174,
    "negocios_desde": "2022-03-30",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 86.0,
-    "n": 5.0,
-    "pu_medio": 898.059251,
-    "pct_curva": 68.83
+    "data": "2026-12-17",
+    "qtd": 109.0,
+    "n": 15.0,
+    "pu_medio": 1024.16402,
+    "pct_curva": 78.44
    }
   },
   {
@@ -11862,14 +11862,14 @@
      99.0055
     ]
    ],
-   "negocios_dias": 999,
+   "negocios_dias": 1000,
    "negocios_desde": "2022-01-14",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 306.0,
-    "n": 5.0,
-    "pu_medio": 669.748915,
-    "pct_curva": 97.63
+    "data": "2026-12-17",
+    "qtd": 2.0,
+    "n": 2.0,
+    "pu_medio": 674.001375,
+    "pct_curva": 98.19
    }
   },
   {
@@ -12849,14 +12849,14 @@
      97.0337
     ]
    ],
-   "negocios_dias": 524,
+   "negocios_dias": 525,
    "negocios_desde": "2023-10-16",
    "ultimo_negocio": {
-    "data": "2026-12-15",
-    "qtd": 2.0,
-    "n": 2.0,
-    "pu_medio": 1025.161948,
-    "pct_curva": 96.25
+    "data": "2026-12-17",
+    "qtd": 7.0,
+    "n": 1.0,
+    "pu_medio": 998.279733,
+    "pct_curva": 93.61
    }
   },
   {
@@ -13507,14 +13507,14 @@
      84.6672
     ]
    ],
-   "negocios_dias": 250,
+   "negocios_dias": 251,
    "negocios_desde": "2025-09-01",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 2392.0,
-    "n": 11.0,
-    "pu_medio": 884.462797,
-    "pct_curva": 84.53
+    "data": "2026-12-17",
+    "qtd": 2.0,
+    "n": 2.0,
+    "pu_medio": 967.620544,
+    "pct_curva": 92.43
    }
   },
   {
@@ -13836,14 +13836,14 @@
      85.5699
     ]
    ],
-   "negocios_dias": 185,
+   "negocios_dias": 186,
    "negocios_desde": "2026-01-08",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 3326.0,
-    "n": 18.0,
-    "pu_medio": 851.928668,
-    "pct_curva": 85.14
+    "data": "2026-12-17",
+    "qtd": 4.0,
+    "n": 2.0,
+    "pu_medio": 929.389519,
+    "pct_curva": 92.83
    }
   },
   {
@@ -14494,14 +14494,14 @@
      86.4197
     ]
    ],
-   "negocios_dias": 477,
+   "negocios_dias": 478,
    "negocios_desde": "2024-03-22",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 152.0,
-    "n": 6.0,
-    "pu_medio": 906.463141,
-    "pct_curva": 86.84
+    "data": "2026-12-17",
+    "qtd": 3424.0,
+    "n": 9.0,
+    "pu_medio": 901.308367,
+    "pct_curva": 86.29
    }
   },
   {
@@ -14823,14 +14823,14 @@
      77.0659
     ]
    ],
-   "negocios_dias": 467,
+   "negocios_dias": 468,
    "negocios_desde": "2024-12-04",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 5339.0,
-    "n": 10.0,
-    "pu_medio": 779.712158,
-    "pct_curva": 77.92
+    "data": "2026-12-17",
+    "qtd": 1.0,
+    "n": 1.0,
+    "pu_medio": 811.705671,
+    "pct_curva": 81.07
    }
   },
   {
@@ -15810,14 +15810,14 @@
      97.1809
     ]
    ],
-   "negocios_dias": 1011,
+   "negocios_dias": 1012,
    "negocios_desde": "2022-06-15",
    "ultimo_negocio": {
-    "data": "2026-12-16",
-    "qtd": 91.0,
-    "n": 4.0,
-    "pu_medio": 245.926523,
-    "pct_curva": 97.86
+    "data": "2026-12-17",
+    "qtd": 293.0,
+    "n": 11.0,
+    "pu_medio": 248.898584,
+    "pct_curva": 98.98
    }
   },
   {
@@ -17831,14 +17831,14 @@
      68.699
     ]
    ],
-   "negocios_dias": 278,
+   "negocios_dias": 279,
    "negocios_desde": "2022-07-27",
    "ultimo_negocio": {
-    "data": "2026-12-11",
-    "qtd": 60384.0,
-    "n": 2.0,
-    "pu_medio": 79.310633,
-    "pct_curva": 69.67
+    "data": "2026-12-17",
+    "qtd": 179036.0,
+    "n": 4.0,
+    "pu_medio": 78.418081,
+    "pct_curva": 68.64
    }
   },
   {
@@ -18790,19 +18790,14 @@
    "taxa_indicativa": null,
    "taxa_compra": null,
    "taxa_venda": null,
-   "pu": 46.59764,
-   "pct_par": 40.12,
+   "pu": 40.632706,
+   "pct_par": 34.86,
    "duration_anos": null,
    "var_taxa_1d": null,
    "var_taxa_5d": null,
-   "var_pct_par_1d": 5.56,
+   "var_pct_par_1d": -5.26,
    "var_pct_par_5d": null,
    "historico": [
-    [
-     "2025-07-18",
-     null,
-     40.03
-    ],
     [
      "2025-08-05",
      null,
@@ -19097,16 +19092,21 @@
      "2026-12-09",
      null,
      40.12
+    ],
+    [
+     "2026-12-17",
+     null,
+     34.86
     ]
    ],
-   "negocios_dias": 71,
+   "negocios_dias": 72,
    "negocios_desde": "2025-01-16",
    "ultimo_negocio": {
-    "data": "2026-12-09",
-    "qtd": 1329.0,
-    "n": 1.0,
-    "pu_medio": 46.59764,
-    "pct_curva": 40.12
+    "data": "2026-12-17",
+    "qtd": 1212.0,
+    "n": 3.0,
+    "pu_medio": 40.632706,
+    "pct_curva": 34.86
    }
   },
   {
