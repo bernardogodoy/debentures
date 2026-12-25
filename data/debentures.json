@@ -2,7 +2,7 @@
  "data_referencia": "2026-12-24",
  "data_anterior": "2026-12-23",
  "anbima_desde": "2026-09-14",
- "gerado_em": "2026-12-25T03:21+00:00",
+ "gerado_em": "2026-12-25T17:16+00:00",
  "fonte": "ANBIMA (taxas indicativas) e SND/debentures.com.br (negócios)",
  "emissores": [
   "CSN",
@@ -676,14 +676,14 @@
      70.3299
     ]
    ],
-   "negocios_dias": 661,
+   "negocios_dias": 662,
    "negocios_desde": "2023-01-25",
    "ultimo_negocio": {
-    "data": "2026-12-23",
-    "qtd": 16682.0,
-    "n": 13.0,
-    "pu_medio": 353.029687,
-    "pct_curva": 70.52
+    "data": "2026-12-24",
+    "qtd": 9.0,
+    "n": 1.0,
+    "pu_medio": 325.143665,
+    "pct_curva": 64.91
    }
   },
   {
